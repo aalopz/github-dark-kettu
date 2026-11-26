@@ -1,7 +1,7 @@
 {
   "name": "GitHub Dark",
   "description": "Mobile color port of Sango's GitHub Dark theme",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "authors": [
     {
       "name": "Sango"
@@ -30,8 +30,7 @@
     "BACKGROUND_ACCENT": [
       "#111D2E"
     ],
-    "BACKGROUND_BASE_LOWEST": 
-[
+    "BACKGROUND_BASE_LOWEST": [
       "#070A10"
     ],
     "BACKGROUND_BASE_LOWER": [
@@ -82,8 +81,7 @@
     "CHANNEL_ICON": [
       "#8B949E"
     ],
-    "CHANNEL_TEXT_AREA_PLACEHOLDER": 
-[
+    "CHANNEL_TEXT_AREA_PLACEHOLDER": [
       "#8B949E"
     ],
     "HEADER_PRIMARY": [
@@ -127,6 +125,111 @@
     ],
     "INTERACTIVE_MUTED": [
       "#4C5258"
+    ],
+    "CHANNEL_BACKGROUND_DEFAULT": [
+      "#090C10"
+    ],
+    "STANDALONE_CHANNEL_CONTENT_BACKGROUND": [
+      "#090C10"
+    ],
+    "CHAT_BANNER_BG": [
+      "#0D1117"
+    ],
+    "MOBILE_ACTIONSHEET_BACKGROUND": [
+      "#161B22"
+    ],
+    "MOBILE_ACTIONSHEET_GRADIENT_BACKGROUND_DEFAULT": [
+      "#161B22"
+    ],
+    "MODAL_BACKGROUND": [
+      "#161B22"
+    ],
+    "MODAL_FOOTER_BACKGROUND": [
+      "#161B22"
+    ],
+    "CARD_BACKGROUND_DEFAULT": [
+      "#161B22"
+    ],
+    "MOBILE_EMBED_BACKGROUND_DEFAULT": [
+      "#161B22"
+    ],
+    "MOBILE_EXPRESSION_PICKER_BACKGROUND_DEFAULT": [
+      "#161B22"
+    ],
+    "MOBILE_TYPING_INDICATOR_BACKGROUND_DEFAULT": [
+      "#161B22"
+    ],
+    "BACKGROUND_MOD_SUBTLE": [
+      "#21262D42"
+    ],
+    "BACKGROUND_MOD_NORMAL": [
+      "#21262D70"
+    ],
+    "BACKGROUND_MOD_STRONG": [
+      "#21262D85"
+    ],
+    "STANDALONE_CHANNEL_HEADER_BORDER": [
+      "#30363D"
+    ],
+    "BORDER_MUTED": [
+      "#30363D"
+    ],
+    "CHAT_INPUT_BACKGROUND": [
+      "#070A10"
+    ],
+    "INPUT_BACKGROUND_DEFAULT": [
+      "#070A10"
+    ],
+    "INPUT_PLACEHOLDER_TEXT_DEFAULT": [
+      "#8B949E"
+    ],
+    "ICON_DEFAULT": [
+      "#C9D1D9"
+    ],
+    "TEXT_SUBTLE": [
+      "#8B949E"
+    ],
+    "INTERACTIVE_TEXT_DEFAULT": [
+      "#8B949E"
+    ],
+    "INTERACTIVE_ICON_DEFAULT": [
+      "#8B949E"
+    ],
+    "INTERACTIVE_TEXT_HOVER": [
+      "#DCDDDE"
+    ],
+    "INTERACTIVE_ICON_HOVER": [
+      "#DCDDDE"
+    ],
+    "INTERACTIVE_TEXT_ACTIVE": [
+      "#FFFFFF"
+    ],
+    "INTERACTIVE_ICON_ACTIVE": [
+      "#FFFFFF"
+    ],
+    "TEXT_FEEDBACK_CRITICAL": [
+      "#ED4245"
+    ],
+    "ICON_FEEDBACK_CRITICAL": [
+      "#ED4245"
+    ],
+    "TEXT_FEEDBACK_POSITIVE": [
+      "#4FDC7C"
+    ],
+    "ICON_FEEDBACK_POSITIVE": [
+      "#4FDC7C"
+    ],
+    "TEXT_FEEDBACK_WARNING": [
+      "#FAA81A"
+    ],
+    "ICON_FEEDBACK_WARNING": [
+      "#FAA81A"
+    ],
+    "MESSAGE_MENTIONED_BACKGROUND_DEFAULT": [
+      "#0D111777"
+    ],
+    "MESSAGE_MENTIONED_BACKGROUND_HOVER": [
+      "#1421353B"
     ]
   },
   "rawColors": {
@@ -141,6 +244,106 @@
     "PRIMARY_660": "#0D1117",
     "PRIMARY_700": "#070A10",
     "PRIMARY_800": "#070A10",
-    "BRAND_500": "#5865F2"
+    "BRAND_500": "#5865F2",
+    "NEUTRAL_1": "#F0F6FC",
+    "NEUTRAL_2": "#EEF4FA",
+    "NEUTRAL_3": "#ECF2F8",
+    "NEUTRAL_4": "#EAF0F6",
+    "NEUTRAL_5": "#E8EEF5",
+    "NEUTRAL_6": "#E6ECF3",
+    "NEUTRAL_7": "#E4EAF1",
+    "NEUTRAL_8": "#E2E8EF",
+    "NEUTRAL_9": "#E0E6ED",
+    "NEUTRAL_10": "#DEE4EB",
+    "NEUTRAL_11": "#DBE3EA",
+    "NEUTRAL_12": "#D9E1E8",
+    "NEUTRAL_13": "#D7DFE6",
+    "NEUTRAL_14": "#D5DDE4",
+    "NEUTRAL_15": "#D3DBE2",
+    "NEUTRAL_16": "#D1D9E0",
+    "NEUTRAL_17": "#CFD7DF",
+    "NEUTRAL_18": "#CDD5DD",
+    "NEUTRAL_19": "#CBD3DB",
+    "NEUTRAL_20": "#C9D1D9",
+    "NEUTRAL_21": "#C7CFD7",
+    "NEUTRAL_22": "#C4CCD4",
+    "NEUTRAL_23": "#C2CAD2",
+    "NEUTRAL_24": "#BFC7D0",
+    "NEUTRAL_25": "#BDC5CD",
+    "NEUTRAL_26": "#BAC2CB",
+    "NEUTRAL_27": "#B8C0C8",
+    "NEUTRAL_28": "#B5BDC6",
+    "NEUTRAL_29": "#B3BBC4",
+    "NEUTRAL_30": "#B0B9C1",
+    "NEUTRAL_31": "#AEB6BF",
+    "NEUTRAL_32": "#ABB4BD",
+    "NEUTRAL_33": "#A9B1BA",
+    "NEUTRAL_34": "#A6AFB8",
+    "NEUTRAL_35": "#A4ACB6",
+    "NEUTRAL_36": "#A1AAB3",
+    "NEUTRAL_37": "#9FA8B1",
+    "NEUTRAL_38": "#9CA5AF",
+    "NEUTRAL_39": "#9AA3AC",
+    "NEUTRAL_40": "#97A0AA",
+    "NEUTRAL_41": "#959EA7",
+    "NEUTRAL_42": "#929BA5",
+    "NEUTRAL_43": "#9099A3",
+    "NEUTRAL_44": "#8D96A0",
+    "NEUTRAL_45": "#8B949E",
+    "NEUTRAL_46": "#879099",
+    "NEUTRAL_47": "#838B95",
+    "NEUTRAL_48": "#7E8790",
+    "NEUTRAL_49": "#7A828B",
+    "NEUTRAL_50": "#767E87",
+    "NEUTRAL_51": "#727A82",
+    "NEUTRAL_52": "#6E757D",
+    "NEUTRAL_53": "#697179",
+    "NEUTRAL_54": "#656C74",
+    "NEUTRAL_55": "#61686F",
+    "NEUTRAL_56": "#5D646B",
+    "NEUTRAL_57": "#595F66",
+    "NEUTRAL_58": "#545B61",
+    "NEUTRAL_59": "#50565D",
+    "NEUTRAL_60": "#4C5258",
+    "NEUTRAL_61": "#494F55",
+    "NEUTRAL_62": "#464C53",
+    "NEUTRAL_63": "#444A50",
+    "NEUTRAL_64": "#41474D",
+    "NEUTRAL_65": "#3E444A",
+    "NEUTRAL_66": "#3B4148",
+    "NEUTRAL_67": "#383E45",
+    "NEUTRAL_68": "#363C42",
+    "NEUTRAL_69": "#333940",
+    "NEUTRAL_70": "#30363D",
+    "NEUTRAL_71": "#2E333A",
+    "NEUTRAL_72": "#2B3138",
+    "NEUTRAL_73": "#282E35",
+    "NEUTRAL_74": "#262B32",
+    "NEUTRAL_75": "#242930",
+    "NEUTRAL_76": "#21262D",
+    "NEUTRAL_77": "#1F242B",
+    "NEUTRAL_78": "#1D2229",
+    "NEUTRAL_79": "#1A1F26",
+    "NEUTRAL_80": "#181D24",
+    "NEUTRAL_81": "#161B22",
+    "NEUTRAL_82": "#141920",
+    "NEUTRAL_83": "#12171E",
+    "NEUTRAL_84": "#11151B",
+    "NEUTRAL_85": "#0F1319",
+    "NEUTRAL_86": "#0D1117",
+    "NEUTRAL_87": "#0C1016",
+    "NEUTRAL_88": "#0B0F14",
+    "NEUTRAL_89": "#0B0E13",
+    "NEUTRAL_90": "#0A0D11",
+    "NEUTRAL_91": "#090C10",
+    "NEUTRAL_92": "#090C10",
+    "NEUTRAL_93": "#090C10",
+    "NEUTRAL_94": "#080B10",
+    "NEUTRAL_95": "#080B10",
+    "NEUTRAL_96": "#080B10",
+    "NEUTRAL_97": "#080B10",
+    "NEUTRAL_98": "#070A10",
+    "NEUTRAL_99": "#070A10",
+    "NEUTRAL_100": "#070A10"
   }
 }
