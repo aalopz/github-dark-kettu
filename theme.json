@@ -1,0 +1,146 @@
+{
+  "name": "GitHub Dark",
+  "description": "Mobile color port of Sango's GitHub Dark theme",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Sango"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "CHAT_BACKGROUND": [
+      "#090C10"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#090C10"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#0D1117"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#161B22"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#070A10"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#161B22"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#111D2E"
+    ],
+    "BACKGROUND_BASE_LOWEST": 
+[
+      "#070A10"
+    ],
+    "BACKGROUND_BASE_LOWER": [
+      "#090C10"
+    ],
+    "BACKGROUND_BASE_LOW": [
+      "#0D1117"
+    ],
+    "BACKGROUND_SURFACE_HIGH": [
+      "#161B22"
+    ],
+    "BACKGROUND_SURFACE_HIGHER": [
+      "#161B22"
+    ],
+    "BACKGROUND_SURFACE_HIGHEST": [
+      "#21262D"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#21262D42"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#21262D70"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#21262D85"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#21262D"
+    ],
+    "BACKGROUND_MENTIONED": [
+      "#0D111777"
+    ],
+    "BACKGROUND_MENTIONED_HOVER": [
+      "#1421353B"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#04040512"
+    ],
+    "BORDER_SUBTLE": [
+      "#30363D"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#070A10"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#8B949E"
+    ],
+    "CHANNEL_ICON": [
+      "#8B949E"
+    ],
+    "CHANNEL_TEXT_AREA_PLACEHOLDER": 
+[
+      "#8B949E"
+    ],
+    "HEADER_PRIMARY": [
+      "#F0F6FC"
+    ],
+    "HEADER_SECONDARY": [
+      "#8B949E"
+    ],
+    "TEXT_NORMAL": [
+      "#C9D1D9"
+    ],
+    "TEXT_DEFAULT": [
+      "#C9D1D9"
+    ],
+    "TEXT_STRONG": [
+      "#F0F6FC"
+    ],
+    "TEXT_MUTED": [
+      "#8B949E"
+    ],
+    "TEXT_LINK": [
+      "#58A6FF"
+    ],
+    "TEXT_POSITIVE": [
+      "#4FDC7C"
+    ],
+    "TEXT_WARNING": [
+      "#FAA81A"
+    ],
+    "TEXT_DANGER": [
+      "#ED4245"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#8B949E"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#DCDDDE"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#FFFFFF"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#4C5258"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#F0F6FC",
+    "PRIMARY_200": "#C9D1D9",
+    "PRIMARY_300": "#8B949E",
+    "PRIMARY_360": "#8B949E",
+    "PRIMARY_400": "#8B949E",
+    "PRIMARY_500": "#30363D",
+    "PRIMARY_600": "#090C10",
+    "PRIMARY_630": "#0D1117",
+    "PRIMARY_660": "#0D1117",
+    "PRIMARY_700": "#070A10",
+    "PRIMARY_800": "#070A10",
+    "BRAND_500": "#5865F2"
+  }
+}
